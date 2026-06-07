@@ -1,13 +1,13 @@
 {
   "expo": {
-    "name": "happyexam",
-    "slug": "happyexam",
+    "name": "Happyexam: Class 10 CBSE, ICSE & State Boards",
+    "slug": "Happyexam: Class 10 CBSE, ICSE & State Boards",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/images/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -15,15 +15,26 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.happyexam.clas10",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroudnColor": "#ffffff"
       }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/cofosans-regular.otf",
+            "./assets/fonts/cofosans-medium.otf",
+            "./assets/fonts/cofosans-bold.otf"
+          ]
+        }
+      ],
+      "expo-image",
+      "expo-audio",
+      "expo-asset"
+    ]
   }
 }

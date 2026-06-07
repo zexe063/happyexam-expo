@@ -1,0 +1,55 @@
+export const icons = {
+  welcomeIllustration: require('@assetIcons/welcomeIllustration.svg'),
+  english: require('@assetIcons/english.svg'),
+  hindi: require('@assetIcons/hindi.svg'),
+  tenth: require('@assetIcons/tenth.svg'),
+  youtube: require('@assetIcons/youtube.svg'),
+  instagram: require('@assetIcons/instagram.svg'),
+  google: require('@assetIcons/google.svg'),
+  family: require('@assetIcons/family.svg'),
+  time: require('@assetIcons/time.svg'),
+  streak: require('@assetIcons/streak.svg'),
+  hearts: require('@assetIcons/hearts.svg'),
+  premiumHeart: require('@assetIcons/premiumHeart.svg'),
+  premiumNotes: require('@assetIcons/premiumNotes.svg'),
+  premiumVideo: require('@assetIcons/premiumVideo.svg'),
+  HEP: require('@assetIcons/HEP.svg'),
+  league: require('@assetIcons/league.svg'),
+  rank1: require('@assetIcons/rank1.svg'),
+  rank2: require('@assetIcons/rank2.svg'),
+  rank3: require('@assetIcons/rank3.svg'),
+  lessons: require('@assetIcons/lessons.svg'),
+  questions: require('@assetIcons/questions.svg'),
+  levelNormal: require('@assetIcons/levelNormal.svg'),
+  levelSolve: require('@assetIcons/levelSolve.svg'),
+  levelCompleted: require('@assetIcons/levelCompleted.svg'),
+  confetti: require('@assetIcons/confetti.svg'),
+  magnify: require('@assetIcons/magnify.svg'),
+  lessonCompleted: require('@assetIcons/lessonCompleted.svg'),
+  correct: require('@assetIcons/correct.svg'),
+  wrong: require('@assetIcons/wrong.svg'),
+  networkErrorIcon: require('@assetIcons/networkErrorIcon.svg'),
+  serverErrorIcon: require('@assetIcons/serverErrorIcon.svg'),
+}
+
+
+
+export const avatarCollection  =[
+      {id:1, bgcolor:"#C8B6FF"},
+      {id:2, bgcolor:"#FC9DA7"},
+      {id:3, bgcolor:"#FC8589"},
+      {id:4, bgcolor:"#B2F3E8"},
+      {id:5, bgcolor:"#83C3FB"},
+      {id:6, bgcolor:"#FDE18D"},
+      {id:7, bgcolor:"#B9E0FC"},
+      {id:8, bgcolor:"#FDD0EC"},
+      {id:9, bgcolor:"#FDC99A"},
+      {id:10, bgcolor:"#CAB8FC"},
+      {id:11, bgcolor:"#FBD357"},
+      {id:12, bgcolor:"#FCB6A1"},
+      {id:13, bgcolor:"#F9E0BF"},
+      {id:14, bgcolor:"#F8DCB3"},
+      {id:15, bgcolor:"#BCF6C8"}
+    ]
+
+
